@@ -1,6 +1,7 @@
 Documentation of the steps taken to reverse engineer the protocol.
 
 # Pinout
+The Anycubic printers and the ACE use an Molex Micro-Fit connector. 4-pin for the printer side and 6-pin for the ACE side. Only the 4-pin is required to connect to the printer. On the PC side, a regular USB-2.0 connector is used.
 ## Molex Micro-Fit (Printer side)
 <img width="210" height="247" alt="image" src="https://github.com/user-attachments/assets/8f04b95e-912c-4c84-8096-15862f5b425d" />
 
